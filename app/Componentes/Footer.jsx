@@ -1,0 +1,1 @@
+//Componentes sao criados para serem replicados em outras paginas
